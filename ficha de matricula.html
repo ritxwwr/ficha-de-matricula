@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha de Matrícula</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .contenedor {
+            width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        .volver {
+            color: #4a4a9c;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        h1 {
+            margin-top: 10px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 25px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <a href="#" class="volver">← Volver al Listado</a>
+
+        <h1>📋 Ficha de Matrícula</h1>
+        <p>Complete los datos del nuevo estudiante.</p>
+        <hr>
+
+        <form>
+            <label>Nombres Completos:</label>
+            <input type="text" placeholder="Ej. Ana Lucía" required>
+
+            <label>Apellidos:</label>
+            <input type="text" placeholder="Ej. Torres Vega" required>
+
+            <label>Correo Electrónico:</label>
+            <input type="email" placeholder="alumno@instituto.edu.pe" required>
+
+            <label>Carrera:</label>
+            <select required>
+                <option value="">-- Seleccionar --</option>
+                <option>Ingeniería de Sistemas</option>
+                <option>Administración</option>
+                <option>Contabilidad</option>
+                <option>Diseño Gráfico</option>
+            </select>
+
+            <button type="submit">☑ GUARDAR DATOS</button>
+        </form>
+    </div>
+
+</body>
+</html>
